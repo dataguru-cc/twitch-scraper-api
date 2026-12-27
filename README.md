@@ -46,7 +46,7 @@ Scrape Twitch streamer channel info, follower count, bio, social links, and broa
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/twitch/profile`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/twitch-profile/
 - Documentation: https://dataguru.cc/documentation/twitch-profile/
 
@@ -209,7 +209,7 @@ Scrape active streams, viewers, and channels for a Twitch game or category.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/twitch/category`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/twitch-category/
 - Documentation: https://dataguru.cc/documentation/twitch-category/
 
@@ -324,7 +324,7 @@ Scrape live stream status, stream title, game/category, viewer count, and uptime
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/twitch/stream`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/twitch-stream/
 - Documentation: https://dataguru.cc/documentation/twitch-stream/
 
